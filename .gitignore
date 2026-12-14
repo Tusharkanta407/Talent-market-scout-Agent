@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.local
+**/.env
+!**/.env.example
+
+# Assessment brief (must not be committed)
+Assignment.md
+*.pdf
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/data/
+backend/.cache/
+
+# Node
+node_modules/
+dist/
+
+# Editor / tooling
+.cursor/
+.aistudio/
+.vscode/
+.DS_Store
