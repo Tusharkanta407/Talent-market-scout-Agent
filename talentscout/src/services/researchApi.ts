@@ -10,10 +10,18 @@ import type {
   WorkspaceSettings,
 } from '../types/research';
 
-// All data comes from the FastAPI backend (proxied at /api by server.ts).
+// Locally, leave VITE_API_BASE_URL empty so /api is proxied by server.ts.
+// On Vercel, set VITE_API_BASE_URL to the Railway backend origin (no trailing slash).
+const API_BASE = String(import.meta.env.VITE_API_BASE_URL ?? '')
+  .trim()
+  .replace(/\/$/, '');
+
+function apiUrl(path: string): string {
+  return `${API_BASE}${path.startsWith('/') ? path : `/${path}`}`;
+}
 
 async function api<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(path, {
+  const res = await fetch(apiUrl(path), {
     ...init,
     headers: { 'Content-Type': 'application/json', ...(init?.headers ?? {}) },
   });
@@ -173,7 +181,7 @@ function activityToStep(a: ActivityEvent): AgentTimelineStep {
 }
 
 async function streamRun(path: string, body: unknown, handlers: RunStreamHandlers): Promise<ResearchSession | null> {
-  const res = await fetch(path, {
+  const res = await fetch(apiUrl(path), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'text/event-stream' },
     body: JSON.stringify(body ?? {}),
@@ -315,7 +323,7 @@ export function requestDraftPlanChat(payload: {
 }
 
 export async function downloadBriefMarkdown(threadId: string, filename: string): Promise<void> {
-  const res = await fetch(`/api/runs/${encodeURIComponent(threadId)}/brief.md`);
+  const res = await fetch(apiUrl(`/api/runs/${encodeURIComponent(threadId)}/brief.md`));
   if (!res.ok) throw new Error('Brief is not ready yet.');
   const blob = new Blob([await res.text()], { type: 'text/markdown;charset=utf-8' });
   const url = URL.createObjectURL(blob);

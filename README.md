@@ -76,6 +76,17 @@ docker build -f backend/Dockerfile -t talentscout-api .
 docker run --env-file .env -p 8000:8000 talentscout-api
 ```
 
+### Deploy (Railway + Vercel)
+
+- **Backend (Railway):** root `railway.toml` builds `backend/Dockerfile`. Set the same env vars as `.env`. Public port **8000**. Prefer a Supabase **pooler** `DATABASE_URL` (IPv4).
+- **Frontend (Vercel):** import the repo, set **Root Directory** to `talentscout`, and add:
+
+```text
+VITE_API_BASE_URL=https://YOUR-RAILWAY-SERVICE.up.railway.app
+```
+
+  Then on Railway set `CORS_ORIGINS` to your Vercel URL (and `http://localhost:3000` if you still develop locally). Leave `VITE_API_BASE_URL` empty for local `npm run dev` so `/api` stays proxied by `server.ts`.
+
 ## How the agent works
 
 ```mermaid
