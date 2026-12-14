@@ -1,7 +1,9 @@
-# Set Railway service Root Directory to `backend` so this file and Dockerfile are used.
+# Prefer the repo-root railway.toml. If you point Railway Config File at
+# `/backend/railway.toml`, keep Root Directory empty — dockerfilePath is repo-root-relative.
 [build]
 builder = "DOCKERFILE"
-dockerfilePath = "Dockerfile"
+dockerfilePath = "backend/Dockerfile"
+watchPatterns = ["backend/**"]
 
 [deploy]
 startCommand = "uvicorn app.api.main:app --host 0.0.0.0 --port $PORT"

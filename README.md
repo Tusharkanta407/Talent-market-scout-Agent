@@ -72,7 +72,7 @@ The graph tests cover: pausing and resuming on the same thread, skipping clarifi
 ### Docker (backend)
 
 ```powershell
-docker build -t talentscout-api backend
+docker build -f backend/Dockerfile -t talentscout-api .
 docker run --env-file .env -p 8000:8000 talentscout-api
 ```
 

@@ -1,3 +1,5 @@
+# Build from the repository root (Railway build context is the repo root):
+#   docker build -f backend/Dockerfile -t talentscout-api .
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -6,10 +8,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-COPY requirements.txt .
+COPY backend/requirements.txt .
 RUN pip install -r requirements.txt
 
-COPY app ./app
+COPY backend/app ./app
 
 # Without DATABASE_URL the API falls back to SQLite under DATA_DIR; mount a volume there to keep it.
 ENV DATA_DIR=/data CACHE_DIR=/data/cache
