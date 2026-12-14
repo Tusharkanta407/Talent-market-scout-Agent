@@ -56,6 +56,9 @@ def upsert_client(store: BaseStore, data: dict[str, Any]) -> dict[str, Any]:
 
 def delete_client(store: BaseStore, client_id: str) -> None:
     store.delete(("clients",), client_id)
+    for ns in ("preferences", "history", "corrections"):
+        for item in store.search((ns, client_id), limit=1000):
+            store.delete(item.namespace, item.key)
 
 
 # ---- preferences ----
