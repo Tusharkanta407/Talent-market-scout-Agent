@@ -23,52 +23,14 @@ DEFAULT_SETTINGS = {
 }
 
 
-DEMO_CLIENTS = [
-    {
-        "id": "client-ola", "name": "Ola", "industry": "Mobility & EV Technology",
-        "description": "Indian mobility and EV company hiring across Bangalore engineering hubs.",
-        "preferredLocations": ["Bangalore", "Hyderabad", "Pune"], "preferredCurrency": "INR",
-        "defaultWorkMode": "Onsite", "knownCompetitors": ["Uber", "Rapido", "Swiggy"],
-        "researchPreferences": "Benchmark cash CTC in INR LPA. Prioritise consumer-scale product companies.",
-    },
-    {
-        "id": "client-amazon", "name": "Amazon", "industry": "Cloud & E-Commerce",
-        "description": "Cloud and retail organisation hiring across North America and India.",
-        "preferredLocations": ["Seattle", "Austin", "Bangalore"], "preferredCurrency": "USD",
-        "defaultWorkMode": "Onsite", "knownCompetitors": ["Microsoft", "Google"],
-        "researchPreferences": "Report base salary percentiles; note return-to-office policy where postings state it.",
-    },
-]
-
-DEMO_MEMORIES = [
-    {"id": "mem-1", "scope": "Global", "enabled": True, "updatedAt": "2026-12-01T00:00:00Z",
-     "instruction": "Keep fixed base pay separate from variable pay or equity in recommendations."},
-    {"id": "mem-2", "scope": "Ola", "enabled": True, "updatedAt": "2026-12-01T00:00:00Z",
-     "instruction": "Call out when IT-services firms dominate the employer list."},
-]
-
-
 def _store():
     return get_service().store
-
-
-def _seed_once(s) -> None:
-    """First launch: add demo client profiles and memory rules (no fabricated research)."""
-    if s.get(("meta",), "seeded"):
-        return
-    if not mem.list_clients(s):
-        for c in DEMO_CLIENTS:
-            mem.upsert_client(s, dict(c))
-    if not mem.get_memory_items(s):
-        mem.save_memory_items(s, DEMO_MEMORIES)
-    s.put(("meta",), "seeded", {"at": mem.now_iso()})
 
 
 @router.get("/workspace")
 def workspace():
     """Everything the UI needs on load."""
     s = _store()
-    _seed_once(s)
     settings = {**DEFAULT_SETTINGS, **mem.get_settings_record(s), "memories": mem.get_memory_items(s)}
     settings.pop("updated_at", None)
     return {"clients": mem.list_clients(s), "sessions": mem.list_sessions(s), "settings": settings}

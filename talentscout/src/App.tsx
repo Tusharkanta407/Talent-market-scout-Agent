@@ -442,6 +442,7 @@ export default function App() {
               onLaunchFromDraft={handleLaunchFromChatDraft}
               onCreateResearch={(clientId, requirements) => startResearch(clientId, requirements)}
               onCancel={() => setRoute({ view: 'overview' })}
+              onAddClient={() => setRoute({ view: 'clients' })}
             />
           )}
 

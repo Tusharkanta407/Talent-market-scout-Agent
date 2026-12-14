@@ -69,6 +69,7 @@ interface NewResearchViewProps {
   ) => Promise<void>;
   onCreateResearch: (clientId: string, requirements: ResearchRequirements) => Promise<void>;
   onCancel: () => void;
+  onAddClient: () => void;
 }
 
 export function NewResearchView({
@@ -81,6 +82,7 @@ export function NewResearchView({
   onLaunchFromDraft,
   onCreateResearch,
   onCancel,
+  onAddClient,
 }: NewResearchViewProps) {
   const initialClient = clients.find((c) => c.id === preselectedClientId) ?? clients[0];
 
@@ -90,11 +92,7 @@ export function NewResearchView({
   const [isDrafting, setIsDrafting] = useState(false);
   const [chatError, setChatError] = useState<string | null>(null);
   const [draftPlan, setDraftPlan] = useState<DraftPlanState | null>(null);
-  const [quickReplies, setQuickReplies] = useState<string[]>([
-    'Hire SDE-1 Backend Engineer in Bangalore, ₹10–14 LPA, Python & SQL',
-    'Benchmark Senior Data Analyst in Bangalore against Swiggy and Uber',
-    'Staff Platform Engineer in San Francisco, Hybrid, $220k–$260k',
-  ]);
+  const [quickReplies, setQuickReplies] = useState<string[]>([]);
   const [messages, setMessages] = useState<ChatTurn[]>([
     {
       id: 'intro-1',
@@ -222,6 +220,23 @@ export function NewResearchView({
 
     await onCreateResearch(values.clientId, requirements);
   };
+
+  if (clients.length === 0) {
+    return (
+      <div className="h-full flex items-center justify-center px-5">
+        <div className="max-w-[420px] text-center">
+          <h1 className="text-[20px] font-semibold text-[#101828] dark:text-white">Add a client first</h1>
+          <p className="mt-2 text-[13.5px] text-[#667085] dark:text-[#8E96A8]">
+            Research runs belong to a client account. Create one with its locations, currency and competitors, then
+            come back to start research.
+          </p>
+          <Button variant="primary" onClick={onAddClient} className="mt-5">
+            Go to client accounts
+          </Button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="h-full flex flex-col max-w-[880px] mx-auto px-5 sm:px-8 pt-5 pb-4">
