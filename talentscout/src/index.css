@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-accent: #567BE8;
+  --color-accent-hover: #466BD9;
+  --color-surface-dark: #0A0B0E;
+  --color-panel-dark: #0E1015;
+  --color-elevated-dark: #14171F;
+  --color-border-dark: #1F232E;
+}
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #ffffff;
+  --bg-panel: #f8f9fb;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f1f3f6;
+  --border-hairline: #e4e7ec;
+  --border-strong: #d0d5dd;
+  --text-primary: #101828;
+  --text-secondary: #475467;
+  --text-muted: #667085;
+  --accent-primary: #4668D6;
+  --accent-primary-hover: #3A5AC4;
+  --accent-soft: rgba(70, 104, 214, 0.1);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #0a0b0e;
+  --bg-panel: #0d0f13;
+  --bg-elevated: #12151c;
+  --bg-subtle: #181c26;
+  --border-hairline: #1f2430;
+  --border-strong: #2b3242;
+  --text-primary: #f1f3f7;
+  --text-secondary: #a1a9b8;
+  --text-muted: #6f7787;
+  --accent-primary: #5e81e8;
+  --accent-primary-hover: #4d70dc;
+  --accent-soft: rgba(94, 129, 232, 0.14);
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    height: 100%;
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for enterprise density */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(111, 119, 135, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(111, 119, 135, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

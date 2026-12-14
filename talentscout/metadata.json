@@ -1,0 +1,6 @@
+{
+  "name": "TalentScout",
+  "description": "AI-powered talent market intelligence workspace for enterprise Customer Success Managers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
