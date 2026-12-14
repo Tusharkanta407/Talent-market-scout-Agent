@@ -15,5 +15,7 @@ COPY app ./app
 ENV DATA_DIR=/data CACHE_DIR=/data/cache
 VOLUME ["/data"]
 
+# Railway injects PORT; default 8000 for local `docker run -p 8000:8000`.
+ENV PORT=8000
 EXPOSE 8000
-CMD ["uvicorn", "app.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn app.api.main:app --host 0.0.0.0 --port ${PORT}"]
