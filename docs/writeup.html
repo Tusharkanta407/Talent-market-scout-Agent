@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Talent Market Scout — Write-Up</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #101828;
+        --muted: #475467;
+        --line: #e4e7ec;
+        --accent: #4668d6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        color: var(--ink);
+        background: #f6f7fa;
+        line-height: 1.45;
+      }
+      main {
+        max-width: 720px;
+        margin: 2rem auto;
+        padding: 2rem 2.25rem;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      h1 {
+        font-size: 1.35rem;
+        margin: 0 0 0.35rem;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-bottom: 1.25rem;
+      }
+      .meta a {
+        color: var(--accent);
+      }
+      h2 {
+        font-size: 1rem;
+        margin: 1.1rem 0 0.4rem;
+        padding-top: 0.55rem;
+        border-top: 1px solid var(--line);
+      }
+      p,
+      li {
+        font-size: 0.92rem;
+        color: #1d2939;
+        margin: 0.35rem 0;
+      }
+      ul {
+        margin: 0.25rem 0 0.5rem;
+        padding-left: 1.2rem;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1.25rem;
+      }
+      .actions a {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.45rem 0.85rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+      .actions a.primary {
+        background: var(--accent);
+        color: #fff;
+      }
+      .actions a.secondary {
+        border: 1px solid var(--line);
+        color: var(--ink);
+        background: #fff;
+      }
+      @media print {
+        body {
+          background: #fff;
+        }
+        main {
+          border: none;
+          margin: 0;
+          padding: 0;
+          max-width: none;
+        }
+        .actions {
+          display: none;
+        }
+        h2 {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Talent Market Scout — One-Page Write-Up</h1>
+      <p class="meta">
+        <a href="https://github.com/Tusharkanta407/Talent-market-scout-Agent">GitHub repo</a>
+        · API on Railway · UI on Vercel ·
+        <a href="./writeup.pdf">Download PDF</a>
+      </p>
+
+      <h2>Architecture</h2>
+      <p>
+        The agent is a LangGraph <code>StateGraph</code> over typed <code>TalentScoutState</code>. Nodes own one job
+        each; routing and pauses live in the graph, not in the UI.
+      </p>
+      <p>
+        <strong>Flow:</strong> intake → assess_clarity → (clarify | skip) → draft_plan → approve_plan → fetch_postings →
+        assess_coverage → (broaden ≤2×) → parallel analyse_batch via <code>Send</code> → merge_analysis → draft_brief →
+        review_brief → persist_run.
+      </p>
+      <p>
+        Clear requests skip clarify. Broadening is an explicit capped edge. Analysis fans out so LLM batches stay
+        bounded. Salary, demand, and outlook are deterministic Python; the LLM drafts narrative and skills with keyword
+        fallback so counts and pay bands stay auditable.
+      </p>
+      <p>
+        <strong>Stack:</strong> FastAPI + SSE; Adzuna / JSearch / SerpApi as LangChain tools with normalize + cross-source
+        dedupe; Postgres checkpointer + Store (Supabase); React workspace for interrupts and evidence.
+      </p>
+
+      <h2>Human-in-the-loop</h2>
+      <p>
+        Three <code>interrupt()</code> checkpoints; resume is always <code>Command(resume=…)</code> on the same
+        <code>thread_id</code> via the checkpointer.
+      </p>
+      <ul>
+        <li><strong>Clarify</strong> — ambiguous intake; answers to 1–3 questions (skipped if clear).</li>
+        <li><strong>Plan approval</strong> — after plan draft; approve, cancel, or edited fields.</li>
+        <li><strong>Brief review</strong> — after structured brief; approve, corrections, or refine (loops back).</li>
+      </ul>
+      <p>UI HITL cards surface pauses; chat can refine post-brief but does not replace graph interrupts.</p>
+
+      <h2>Failure modes</h2>
+      <ul>
+        <li>
+          <strong>Thin markets / API gaps</strong> — low N, Low confidence, broaden retries; never invent salaries or
+          counts.
+        </li>
+        <li>
+          <strong>Salary disclosure bias</strong> — many ads omit pay; disclosed-only medians can misrepresent the full
+          market.
+        </li>
+        <li>
+          <strong>Title/location ambiguity</strong> — underspecified roles pull the wrong corpus unless clarify/plan edits
+          catch it.
+        </li>
+        <li>
+          <strong>LLM outages</strong> — fallback model + keyword skills + heuristic brief draft with run-note warnings.
+        </li>
+        <li>
+          <strong>Ops</strong> — Supabase direct host may fail over IPv6 (use pooler); Railway SQLite is ephemeral.
+        </li>
+      </ul>
+
+      <h2>What's next</h2>
+      <p>
+        Deeper competitor title mapping; stronger evidence ranking; multi-market compare; CSM templates and scheduled
+        re-runs; eval harness on frozen posting fixtures; managed IPv4-stable Postgres beside the API.
+      </p>
+
+      <div class="actions">
+        <a class="primary" href="./writeup.pdf">Page Write-Up Link (PDF)</a>
+        <a class="secondary" href="./WRITEUP.md">Markdown source</a>
+        <a class="secondary" href="https://github.com/Tusharkanta407/Talent-market-scout-Agent">Repository</a>
+      </div>
+    </main>
+  </body>
+</html>

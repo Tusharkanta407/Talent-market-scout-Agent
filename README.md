@@ -9,8 +9,21 @@ backend/       FastAPI + LangGraph agent (Python 3.12)
 talentscout/   React 19 + Vite workspace UI, Express server proxying /api to the backend
 scripts/       CLI demo and sample generator
 samples/       Two real runs (clear request, ambiguous request) with brief, transcript and evidence
+docs/          One-page write-up (Architecture, HITL, failures, what's next)
 DESIGN.md      Product and graph design notes
 ```
+
+## Page Write-Up Link
+
+Assignment one-pager (Architecture · Human-in-the-loop · Failure modes · What's next):
+
+- **PDF:** [docs/writeup.pdf](./docs/writeup.pdf) — after push:
+  `https://github.com/Tusharkanta407/Talent-market-scout-Agent/blob/main/docs/writeup.pdf`
+- **Hosted page:** [docs/writeup.html](./docs/writeup.html) — raw/GitHub Pages style link after push:
+  `https://htmlpreview.github.io/?https://github.com/Tusharkanta407/Talent-market-scout-Agent/blob/main/docs/writeup.html`
+- **Markdown source:** [docs/WRITEUP.md](./docs/WRITEUP.md)
+
+Regenerate the PDF: `node scripts/make_writeup_pdf.mjs`
 
 ## Quick start
 
