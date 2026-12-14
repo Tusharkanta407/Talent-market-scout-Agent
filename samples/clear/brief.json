@@ -1,0 +1,772 @@
+{
+  "run_id": "run-115e2ff0e9",
+  "client_name": "Demo Client (India)",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "currency": "INR",
+  "generated_at": "2026-12-14T13:08:31+00:00",
+  "summary": "The market for Data Analysts in Bangalore is competitive, with 64 relevant job postings from 59 distinct employers in the last month. The median advertised salary is ₹14.5 LPA, with a range from ₹8.5 LPA to ₹17.0 LPA, indicating a healthy demand for candidates with the right skills.",
+  "insights": [
+    {
+      "fact_id": "demand_volume",
+      "dimension": "demand",
+      "text": "There are 64 relevant postings from 59 distinct employers.",
+      "confidence": "High",
+      "evidence_count": 64,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5983734064",
+        "adzuna:5969568911",
+        "adzuna:5989783492",
+        "adzuna:5987239980",
+        "adzuna:5972370915",
+        "adzuna:5982300432",
+        "adzuna:6000805227",
+        "adzuna:6002220974",
+        "adzuna:6001461608",
+        "adzuna:5972408749",
+        "adzuna:5979238099",
+        "adzuna:5995666089",
+        "adzuna:6000804540",
+        "adzuna:5996767200",
+        "adzuna:5987233012",
+        "adzuna:5988869393",
+        "adzuna:5996252513",
+        "adzuna:5997996462",
+        "adzuna:5991319463",
+        "adzuna:5986177203",
+        "adzuna:5970531286",
+        "adzuna:5994548741",
+        "adzuna:5973111570",
+        "adzuna:5990723811",
+        "adzuna:5987462482",
+        "adzuna:5983333533",
+        "adzuna:6000814523",
+        "adzuna:6000805333",
+        "adzuna:5975254354",
+        "adzuna:5988869388",
+        "adzuna:5993508417",
+        "adzuna:6001429083",
+        "adzuna:5967974292",
+        "adzuna:5996926719",
+        "adzuna:5993596793",
+        "adzuna:5972595057",
+        "adzuna:5993356835",
+        "adzuna:5984919007",
+        "serpapi:2cc676b2a120184f",
+        "serpapi:7c17905f5a55c37b",
+        "serpapi:0582f1274d20b94f",
+        "serpapi:d3fbd431f61a7ea9",
+        "serpapi:cb0ce4aad4156b69",
+        "serpapi:091af6176a13bced",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:33ccf4842bcb0e63",
+        "serpapi:98f03c8b252f6062",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:2c8d50fea6309bed",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:4ec6e460212b6178",
+        "serpapi:563a001587854bd5",
+        "serpapi:94abc566c511ea36",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:cb4900dca22966f8",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a",
+        "serpapi:042fd72450d0e36a",
+        "serpapi:2ce7ba69f354e3e8",
+        "serpapi:caf6939062bc43d1",
+        "serpapi:d5a4d53126b8f18c",
+        "serpapi:972acb1b52624d21"
+      ],
+      "confidence_reason": "64 postings (>= 50)"
+    },
+    {
+      "fact_id": "demand_recency",
+      "dimension": "demand",
+      "text": "34 of the 64 postings were posted in the last 7 days.",
+      "confidence": "High",
+      "evidence_count": 64,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5983734064",
+        "adzuna:5969568911",
+        "adzuna:5989783492",
+        "adzuna:5987239980",
+        "adzuna:5972370915",
+        "adzuna:5982300432",
+        "adzuna:6000805227",
+        "adzuna:6002220974",
+        "adzuna:6001461608",
+        "adzuna:5972408749",
+        "adzuna:5979238099",
+        "adzuna:5995666089",
+        "adzuna:6000804540",
+        "adzuna:5996767200",
+        "adzuna:5987233012",
+        "adzuna:5988869393",
+        "adzuna:5996252513",
+        "adzuna:5997996462",
+        "adzuna:5991319463",
+        "adzuna:5986177203",
+        "adzuna:5970531286",
+        "adzuna:5994548741",
+        "adzuna:5973111570",
+        "adzuna:5990723811",
+        "adzuna:5987462482",
+        "adzuna:5983333533",
+        "adzuna:6000814523",
+        "adzuna:6000805333",
+        "adzuna:5975254354",
+        "adzuna:5988869388",
+        "adzuna:5993508417",
+        "adzuna:6001429083",
+        "adzuna:5967974292",
+        "adzuna:5996926719",
+        "adzuna:5993596793",
+        "adzuna:5972595057",
+        "adzuna:5993356835",
+        "adzuna:5984919007",
+        "serpapi:2cc676b2a120184f",
+        "serpapi:7c17905f5a55c37b",
+        "serpapi:0582f1274d20b94f",
+        "serpapi:d3fbd431f61a7ea9",
+        "serpapi:cb0ce4aad4156b69",
+        "serpapi:091af6176a13bced",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:33ccf4842bcb0e63",
+        "serpapi:98f03c8b252f6062",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:2c8d50fea6309bed",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:4ec6e460212b6178",
+        "serpapi:563a001587854bd5",
+        "serpapi:94abc566c511ea36",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:cb4900dca22966f8",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a",
+        "serpapi:042fd72450d0e36a",
+        "serpapi:2ce7ba69f354e3e8",
+        "serpapi:caf6939062bc43d1",
+        "serpapi:d5a4d53126b8f18c",
+        "serpapi:972acb1b52624d21"
+      ],
+      "confidence_reason": "64 postings (>= 50)"
+    },
+    {
+      "fact_id": "comp_range",
+      "dimension": "compensation",
+      "text": "The median advertised pay is ₹14.5 LPA per year.",
+      "confidence": "Low",
+      "evidence_count": 7,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5987233012",
+        "adzuna:5997996462",
+        "adzuna:5967974292",
+        "adzuna:5993596793",
+        "serpapi:2c8d50fea6309bed",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:972acb1b52624d21"
+      ],
+      "confidence_reason": "only 7 postings disclose pay (11%)"
+    },
+    {
+      "fact_id": "comp_disclosure",
+      "dimension": "compensation",
+      "text": "Only 11% of postings disclose pay.",
+      "confidence": "Low",
+      "evidence_count": 7,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5987233012",
+        "adzuna:5997996462",
+        "adzuna:5967974292",
+        "adzuna:5993596793",
+        "serpapi:2c8d50fea6309bed",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:972acb1b52624d21"
+      ],
+      "confidence_reason": "only 7 postings disclose pay (11%)"
+    },
+    {
+      "fact_id": "skill_sql",
+      "dimension": "skills",
+      "text": "SQL is requested in 23% of postings.",
+      "confidence": "Medium",
+      "evidence_count": 15,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5983734064",
+        "adzuna:6000805227",
+        "adzuna:5996767200",
+        "adzuna:5987233012",
+        "adzuna:5993596793",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a",
+        "serpapi:caf6939062bc43d1",
+        "serpapi:972acb1b52624d21"
+      ],
+      "confidence_reason": "in 23% of 64 postings"
+    },
+    {
+      "fact_id": "skill_data_analysis",
+      "dimension": "skills",
+      "text": "Data analysis is requested in 17% of postings.",
+      "confidence": "Low",
+      "evidence_count": 11,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:6000814523",
+        "adzuna:5975254354",
+        "adzuna:5993508417",
+        "adzuna:6001429083",
+        "adzuna:5972595057",
+        "serpapi:d3fbd431f61a7ea9",
+        "serpapi:091af6176a13bced",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:563a001587854bd5"
+      ],
+      "confidence_reason": "in 17% of 64 postings (thin or minority signal)"
+    },
+    {
+      "fact_id": "skill_power_bi",
+      "dimension": "skills",
+      "text": "Power BI is requested in 17% of postings.",
+      "confidence": "Low",
+      "evidence_count": 11,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5983734064",
+        "adzuna:5996767200",
+        "adzuna:5987233012",
+        "serpapi:2cc676b2a120184f",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:4ec6e460212b6178",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:cb4900dca22966f8",
+        "serpapi:972acb1b52624d21"
+      ],
+      "confidence_reason": "in 17% of 64 postings (thin or minority signal)"
+    },
+    {
+      "fact_id": "demand_experience",
+      "dimension": "demand",
+      "text": "The median minimum experience stated in postings is 5 years.",
+      "confidence": "Medium",
+      "evidence_count": 11,
+      "base_count": 64,
+      "posting_ids": [
+        "adzuna:5989783492",
+        "adzuna:5988869393",
+        "adzuna:5997996462",
+        "adzuna:5988869388",
+        "serpapi:0582f1274d20b94f",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:563a001587854bd5",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:042fd72450d0e36a"
+      ],
+      "confidence_reason": "11 postings"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "title_rationale": "",
+    "salary_band": "₹8.5 LPA - ₹17.0 LPA per year",
+    "salary_band_min": 850000.0,
+    "salary_band_max": 1700000.0,
+    "currency": "INR",
+    "period": "year",
+    "salary_band_confidence": "Low",
+    "top_skills": [
+      "SQL",
+      "Data analysis",
+      "Power BI",
+      "Python",
+      "Data visualisation"
+    ],
+    "notes": [
+      "Highlight SQL and Power BI as key skills in the job ad.",
+      "Consider positioning the salary towards the higher end of the range to attract more candidates.",
+      "Use the title 'Data Analyst' to align with the most common postings in the market."
+    ]
+  },
+  "hiring_outlook": {
+    "outlook": "Competitive",
+    "reason": "There are 64 postings from 59 employers, indicating strong competition.",
+    "signal": {
+      "label": "Competitive",
+      "points": 4,
+      "reasons": [
+        "moderate volume (64 postings)",
+        "59 employers competing",
+        "78% posted in last 14 days"
+      ]
+    }
+  },
+  "demand": {
+    "relevant_postings": 64,
+    "unique_employers": 59,
+    "recency": {
+      "last_7_days": 34,
+      "last_14_days": 50,
+      "last_30_days": 64,
+      "older_than_30_days": 0,
+      "unknown_date": 0
+    },
+    "median_age_days": 7,
+    "fresh_share_14d": 0.781,
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "postings": 3,
+        "posting_ids": [
+          "adzuna:5969568911",
+          "adzuna:5988869393",
+          "adzuna:5988869388"
+        ]
+      },
+      {
+        "company": "Euromonitor",
+        "postings": 2,
+        "posting_ids": [
+          "adzuna:5986177203",
+          "adzuna:5993356835"
+        ]
+      },
+      {
+        "company": "Smiths Detection",
+        "postings": 2,
+        "posting_ids": [
+          "adzuna:5983734064",
+          "adzuna:5996767200"
+        ]
+      },
+      {
+        "company": "Target",
+        "postings": 2,
+        "posting_ids": [
+          "adzuna:6002220974",
+          "adzuna:5987462482"
+        ]
+      },
+      {
+        "company": "3M",
+        "postings": 1,
+        "posting_ids": [
+          "adzuna:5972595057"
+        ]
+      },
+      {
+        "company": "7-Eleven Global Solution Center – India",
+        "postings": 1,
+        "posting_ids": [
+          "adzuna:5994548741"
+        ]
+      },
+      {
+        "company": "99Interview",
+        "postings": 1,
+        "posting_ids": [
+          "serpapi:972acb1b52624d21"
+        ]
+      },
+      {
+        "company": "Acme Services Private Limited",
+        "postings": 1,
+        "posting_ids": [
+          "adzuna:5993596793"
+        ]
+      },
+      {
+        "company": "Aditi Tech Consulting Private Limited",
+        "postings": 1,
+        "posting_ids": [
+          "adzuna:5972408749"
+        ]
+      },
+      {
+        "company": "Airbus Group India Pvt Ltd",
+        "postings": 1,
+        "posting_ids": [
+          "serpapi:94abc566c511ea36"
+        ]
+      }
+    ],
+    "source_mix": {
+      "adzuna": 38,
+      "serpapi": 27
+    },
+    "multi_source_confirmed": 1,
+    "work_mode_mix": {
+      "unspecified": 60,
+      "onsite": 4
+    },
+    "publisher_mix": {
+      "Adzuna": 37,
+      "Shine": 7,
+      "LinkedIn": 6,
+      "Jooble": 2,
+      "JobLeads": 2,
+      "Apna Jobs": 2,
+      "NextHire": 1,
+      "Thermo Fisher Scientific": 1,
+      "Groupe BNP Paribas": 1,
+      "WorkIndia": 1
+    },
+    "top_titles": [
+      {
+        "title": "Data Analyst",
+        "count": 14
+      },
+      {
+        "title": "Senior Data Analyst",
+        "count": 7
+      },
+      {
+        "title": "Sr. Data Analyst",
+        "count": 2
+      },
+      {
+        "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+        "count": 2
+      },
+      {
+        "title": "Data Analyst II",
+        "count": 1
+      },
+      {
+        "title": "Data Analyst- Finance",
+        "count": 1
+      },
+      {
+        "title": "AI Data Analyst",
+        "count": 1
+      },
+      {
+        "title": "DATA ANALYST L3",
+        "count": 1
+      }
+    ]
+  },
+  "compensation": {
+    "currency": "INR",
+    "period": "year",
+    "disclosed": 7,
+    "disclosure_rate": 0.1094,
+    "median": 1450000.0,
+    "p25": 850000.0,
+    "p75": 1700000.0,
+    "min": 270000.0,
+    "max": 1950000.0,
+    "histogram": [
+      {
+        "min": 270000.0,
+        "max": 606000.0,
+        "count": 2
+      },
+      {
+        "min": 606000.0,
+        "max": 942000.0,
+        "count": 0
+      },
+      {
+        "min": 942000.0,
+        "max": 1278000.0,
+        "count": 1
+      },
+      {
+        "min": 1278000.0,
+        "max": 1614000.0,
+        "count": 2
+      },
+      {
+        "min": 1614000.0,
+        "max": 1950000.0,
+        "count": 2
+      }
+    ],
+    "posting_ids": [
+      "adzuna:5987233012",
+      "adzuna:5997996462",
+      "adzuna:5967974292",
+      "adzuna:5993596793",
+      "serpapi:2c8d50fea6309bed",
+      "serpapi:69e09a2cbd5e1cdc",
+      "serpapi:972acb1b52624d21"
+    ],
+    "by_origin": {
+      "structured": 4,
+      "text": 3
+    },
+    "normalization_notes": {},
+    "rejected": {},
+    "quotes_from_descriptions": 0
+  },
+  "skills": [
+    {
+      "skill": "SQL",
+      "count": 15,
+      "share": 0.2344,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5983734064",
+        "adzuna:6000805227",
+        "adzuna:5996767200",
+        "adzuna:5987233012",
+        "adzuna:5993596793",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a",
+        "serpapi:caf6939062bc43d1",
+        "serpapi:972acb1b52624d21"
+      ]
+    },
+    {
+      "skill": "Data analysis",
+      "count": 11,
+      "share": 0.1719,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:6000814523",
+        "adzuna:5975254354",
+        "adzuna:5993508417",
+        "adzuna:6001429083",
+        "adzuna:5972595057",
+        "serpapi:d3fbd431f61a7ea9",
+        "serpapi:091af6176a13bced",
+        "serpapi:cb6a891f1ff3c3d2",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:563a001587854bd5"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "count": 11,
+      "share": 0.1719,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5983734064",
+        "adzuna:5996767200",
+        "adzuna:5987233012",
+        "serpapi:2cc676b2a120184f",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:4ec6e460212b6178",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:cb4900dca22966f8",
+        "serpapi:972acb1b52624d21"
+      ]
+    },
+    {
+      "skill": "Python",
+      "count": 9,
+      "share": 0.1406,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:6000805227",
+        "adzuna:5987233012",
+        "adzuna:5993596793",
+        "serpapi:5b6f57f74dd0a01d",
+        "serpapi:872a36e8a8ac4317",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a",
+        "serpapi:caf6939062bc43d1"
+      ]
+    },
+    {
+      "skill": "Data visualisation",
+      "count": 6,
+      "share": 0.0938,
+      "category": "Domain",
+      "posting_ids": [
+        "adzuna:5983333533",
+        "adzuna:5984919007",
+        "serpapi:7c17905f5a55c37b",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a"
+      ]
+    },
+    {
+      "skill": "Excel",
+      "count": 4,
+      "share": 0.0625,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5987233012",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:042fd72450d0e36a",
+        "serpapi:caf6939062bc43d1"
+      ]
+    },
+    {
+      "skill": "Statistics",
+      "count": 4,
+      "share": 0.0625,
+      "category": "Domain",
+      "posting_ids": [
+        "adzuna:5987233012",
+        "serpapi:0576c0a6f044c556",
+        "serpapi:3e4defc63da57723",
+        "serpapi:2db719ce64c6353a"
+      ]
+    },
+    {
+      "skill": "Data analytics",
+      "count": 3,
+      "share": 0.0469,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5988869388",
+        "adzuna:5993356835",
+        "serpapi:98f03c8b252f6062"
+      ]
+    },
+    {
+      "skill": "Data modelling",
+      "count": 3,
+      "share": 0.0469,
+      "category": "Domain",
+      "posting_ids": [
+        "serpapi:7c17905f5a55c37b",
+        "serpapi:69e09a2cbd5e1cdc",
+        "serpapi:4ec6e460212b6178"
+      ]
+    },
+    {
+      "skill": "Power Query",
+      "count": 3,
+      "share": 0.0469,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5983734064",
+        "serpapi:2cc676b2a120184f",
+        "serpapi:042fd72450d0e36a"
+      ]
+    },
+    {
+      "skill": "Reporting",
+      "count": 3,
+      "share": 0.0469,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5983333533",
+        "adzuna:6001429083",
+        "adzuna:5996926719"
+      ]
+    },
+    {
+      "skill": "Tableau",
+      "count": 3,
+      "share": 0.0469,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5987233012",
+        "serpapi:44a80a4dadcf541e",
+        "serpapi:0576c0a6f044c556"
+      ]
+    },
+    {
+      "skill": "Agile",
+      "count": 2,
+      "share": 0.0312,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5973111570",
+        "serpapi:d5a4d53126b8f18c"
+      ]
+    },
+    {
+      "skill": "Analytics",
+      "count": 2,
+      "share": 0.0312,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5996926719",
+        "serpapi:0582f1274d20b94f"
+      ]
+    },
+    {
+      "skill": "Communication",
+      "count": 2,
+      "share": 0.0312,
+      "category": "Soft",
+      "posting_ids": [
+        "adzuna:5987233012",
+        "serpapi:d5a4d53126b8f18c"
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "company": "Swiggy",
+      "postings": 0,
+      "posting_ids": [],
+      "salary_disclosed": 0,
+      "median_salary": null,
+      "top_skills": [],
+      "top_titles": [],
+      "found": false
+    }
+  ],
+  "run_notes": {
+    "questions_asked": [],
+    "plan_edits": [],
+    "postings_fetched": 168,
+    "postings_analysed": 64,
+    "postings_excluded": 81,
+    "duplicates_removed": 23,
+    "sources_used": {
+      "Adzuna": 111,
+      "JSearch": 0,
+      "SerpApi": 57
+    },
+    "source_errors": [
+      "JSearch (rate_limit): HTTP 429 rate limited",
+      "JSearch (auth): HTTP 403: {\"message\":\"You are not subscribed to this API.\"}"
+    ],
+    "fetch_attempts": 1,
+    "broaden_steps": [],
+    "assumptions": [],
+    "warnings": [
+      "3 postings excluded for seniority far outside the requested 2.0-5.0 years."
+    ],
+    "models_used": [
+      "openai/gpt-4o-mini",
+      "anthropic/claude-haiku-4.5"
+    ],
+    "batches": 6,
+    "extraction_methods": {
+      "llm": 6
+    }
+  },
+  "approved": true,
+  "approved_at": "2026-12-14T13:08:31+00:00",
+  "corrections": []
+}

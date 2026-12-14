@@ -1,0 +1,964 @@
+{
+  "run_id": "run-55d71bc939",
+  "client_name": "Demo Client (US)",
+  "role": "Software Engineer",
+  "location": "Austin",
+  "currency": "USD",
+  "generated_at": "2026-12-14T13:10:15+00:00",
+  "summary": "The market for Software Engineers in Austin is competitive, with 92 relevant job postings from 66 distinct employers in the last month. The median advertised salary is $140k, with a range of $115k to $177k for the middle 50%.",
+  "insights": [
+    {
+      "fact_id": "demand_volume",
+      "dimension": "demand",
+      "text": "There are 92 relevant postings from 66 distinct employers.",
+      "confidence": "High",
+      "evidence_count": 92,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5996272974",
+        "adzuna:5975947797",
+        "adzuna:5977900144",
+        "adzuna:5996233668",
+        "adzuna:5994422570",
+        "adzuna:5996234281",
+        "adzuna:5989975507",
+        "adzuna:5993735106",
+        "adzuna:5989978241",
+        "adzuna:5989973342",
+        "adzuna:5993502432",
+        "adzuna:5993502929",
+        "adzuna:5983861431",
+        "adzuna:5993502930",
+        "adzuna:5993502129",
+        "adzuna:5988076392",
+        "adzuna:5993502921",
+        "adzuna:5989972318",
+        "adzuna:5993502319",
+        "adzuna:5980531765",
+        "adzuna:5999307225",
+        "adzuna:5966895741",
+        "adzuna:5998097841",
+        "adzuna:5991316867",
+        "adzuna:5968756436",
+        "adzuna:5992379691",
+        "adzuna:5992379177",
+        "adzuna:5981041302",
+        "adzuna:5990880841",
+        "adzuna:6001194900",
+        "serpapi:e1fb01cd8625bcb8",
+        "serpapi:6d31a1d9caf63c78",
+        "serpapi:d46123b1c07f8252",
+        "serpapi:ce5ed86c55878500",
+        "serpapi:d9251ef184c99324",
+        "serpapi:cff5e7be52680cd4",
+        "serpapi:9c2f284c45e34546",
+        "serpapi:a9683d0bbfa8b610",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:3a7c54c98a2364b6",
+        "adzuna:5996890207",
+        "adzuna:5970066571",
+        "adzuna:5991331742",
+        "adzuna:6002289368",
+        "adzuna:5981040697",
+        "adzuna:5995395252",
+        "adzuna:5989355920",
+        "adzuna:5991325669",
+        "adzuna:5971850917",
+        "adzuna:5999906028",
+        "adzuna:5980479700",
+        "adzuna:5979846744",
+        "adzuna:5986462430",
+        "adzuna:6001443450",
+        "adzuna:5986462558",
+        "adzuna:5974341702",
+        "adzuna:5995393927",
+        "adzuna:5996249562",
+        "serpapi:d3255eddcbd65426",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:01351cd57517f0ea",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:728e88ea2668259f",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:ab9c9363c88c6ffa",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:1ea072a1a94e573c",
+        "serpapi:178b9b3cd64759ac",
+        "serpapi:8b47717aceb3aa56",
+        "adzuna:5997015107",
+        "adzuna:5978026926",
+        "adzuna:5999247465",
+        "adzuna:5971847751",
+        "adzuna:5999906419",
+        "adzuna:5980497397",
+        "adzuna:5980421498",
+        "adzuna:6000450672",
+        "adzuna:5970238195",
+        "adzuna:5991794359",
+        "adzuna:5967006976",
+        "adzuna:5991332221",
+        "adzuna:5979973245",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:87887959b72e7524",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:fd4bf6417c0b8244",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:351e10285b2e5c11",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "92 postings (>= 50)"
+    },
+    {
+      "fact_id": "demand_recency",
+      "dimension": "demand",
+      "text": "46 of the 92 postings were posted in the last 7 days.",
+      "confidence": "High",
+      "evidence_count": 92,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5996272974",
+        "adzuna:5975947797",
+        "adzuna:5977900144",
+        "adzuna:5996233668",
+        "adzuna:5994422570",
+        "adzuna:5996234281",
+        "adzuna:5989975507",
+        "adzuna:5993735106",
+        "adzuna:5989978241",
+        "adzuna:5989973342",
+        "adzuna:5993502432",
+        "adzuna:5993502929",
+        "adzuna:5983861431",
+        "adzuna:5993502930",
+        "adzuna:5993502129",
+        "adzuna:5988076392",
+        "adzuna:5993502921",
+        "adzuna:5989972318",
+        "adzuna:5993502319",
+        "adzuna:5980531765",
+        "adzuna:5999307225",
+        "adzuna:5966895741",
+        "adzuna:5998097841",
+        "adzuna:5991316867",
+        "adzuna:5968756436",
+        "adzuna:5992379691",
+        "adzuna:5992379177",
+        "adzuna:5981041302",
+        "adzuna:5990880841",
+        "adzuna:6001194900",
+        "serpapi:e1fb01cd8625bcb8",
+        "serpapi:6d31a1d9caf63c78",
+        "serpapi:d46123b1c07f8252",
+        "serpapi:ce5ed86c55878500",
+        "serpapi:d9251ef184c99324",
+        "serpapi:cff5e7be52680cd4",
+        "serpapi:9c2f284c45e34546",
+        "serpapi:a9683d0bbfa8b610",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:3a7c54c98a2364b6",
+        "adzuna:5996890207",
+        "adzuna:5970066571",
+        "adzuna:5991331742",
+        "adzuna:6002289368",
+        "adzuna:5981040697",
+        "adzuna:5995395252",
+        "adzuna:5989355920",
+        "adzuna:5991325669",
+        "adzuna:5971850917",
+        "adzuna:5999906028",
+        "adzuna:5980479700",
+        "adzuna:5979846744",
+        "adzuna:5986462430",
+        "adzuna:6001443450",
+        "adzuna:5986462558",
+        "adzuna:5974341702",
+        "adzuna:5995393927",
+        "adzuna:5996249562",
+        "serpapi:d3255eddcbd65426",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:01351cd57517f0ea",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:728e88ea2668259f",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:ab9c9363c88c6ffa",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:1ea072a1a94e573c",
+        "serpapi:178b9b3cd64759ac",
+        "serpapi:8b47717aceb3aa56",
+        "adzuna:5997015107",
+        "adzuna:5978026926",
+        "adzuna:5999247465",
+        "adzuna:5971847751",
+        "adzuna:5999906419",
+        "adzuna:5980497397",
+        "adzuna:5980421498",
+        "adzuna:6000450672",
+        "adzuna:5970238195",
+        "adzuna:5991794359",
+        "adzuna:5967006976",
+        "adzuna:5991332221",
+        "adzuna:5979973245",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:87887959b72e7524",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:fd4bf6417c0b8244",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:351e10285b2e5c11",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "92 postings (>= 50)"
+    },
+    {
+      "fact_id": "comp_range",
+      "dimension": "compensation",
+      "text": "The median advertised pay for Software Engineers is $140k per year.",
+      "confidence": "Medium",
+      "evidence_count": 29,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5996272974",
+        "adzuna:5975947797",
+        "adzuna:5994422570",
+        "adzuna:5968756436",
+        "serpapi:d46123b1c07f8252",
+        "serpapi:ce5ed86c55878500",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:3a7c54c98a2364b6",
+        "adzuna:5996890207",
+        "adzuna:5995395252",
+        "adzuna:5989355920",
+        "adzuna:5995393927",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:1ea072a1a94e573c",
+        "adzuna:5997015107",
+        "adzuna:5999247465",
+        "adzuna:6000450672",
+        "adzuna:5970238195",
+        "adzuna:5991794359",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "29 postings disclose pay (32%); disclosers may not be representative"
+    },
+    {
+      "fact_id": "comp_disclosure",
+      "dimension": "compensation",
+      "text": "32% of postings disclose salary information.",
+      "confidence": "Medium",
+      "evidence_count": 29,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5996272974",
+        "adzuna:5975947797",
+        "adzuna:5994422570",
+        "adzuna:5968756436",
+        "serpapi:d46123b1c07f8252",
+        "serpapi:ce5ed86c55878500",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:3a7c54c98a2364b6",
+        "adzuna:5996890207",
+        "adzuna:5995395252",
+        "adzuna:5989355920",
+        "adzuna:5995393927",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:1ea072a1a94e573c",
+        "adzuna:5997015107",
+        "adzuna:5999247465",
+        "adzuna:6000450672",
+        "adzuna:5970238195",
+        "adzuna:5991794359",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "29 postings disclose pay (32%); disclosers may not be representative"
+    },
+    {
+      "fact_id": "skill_full_stack_development",
+      "dimension": "skills",
+      "text": "Full Stack Development is requested in 17% of postings.",
+      "confidence": "Low",
+      "evidence_count": 16,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5981040697",
+        "adzuna:5995395252",
+        "adzuna:5989355920",
+        "adzuna:5991325669",
+        "adzuna:5971850917",
+        "adzuna:5999906028",
+        "adzuna:5980479700",
+        "adzuna:5979846744",
+        "adzuna:5986462430",
+        "adzuna:5986462558",
+        "adzuna:5995393927",
+        "adzuna:5996249562",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:ab9c9363c88c6ffa",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:1ea072a1a94e573c"
+      ],
+      "confidence_reason": "in 17% of 92 postings (thin or minority signal)"
+    },
+    {
+      "fact_id": "skill_typescript",
+      "dimension": "skills",
+      "text": "TypeScript is requested in 17% of postings.",
+      "confidence": "Low",
+      "evidence_count": 16,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5975947797",
+        "adzuna:5992379691",
+        "serpapi:d9251ef184c99324",
+        "adzuna:5991331742",
+        "adzuna:5974341702",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:8b47717aceb3aa56",
+        "adzuna:5991794359",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "in 17% of 92 postings (thin or minority signal)"
+    },
+    {
+      "fact_id": "skill_react",
+      "dimension": "skills",
+      "text": "React is requested in 14% of postings.",
+      "confidence": "Low",
+      "evidence_count": 13,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5989972318",
+        "serpapi:e1fb01cd8625bcb8",
+        "adzuna:6001443450",
+        "serpapi:d3255eddcbd65426",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:178b9b3cd64759ac",
+        "serpapi:8b47717aceb3aa56",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:87887959b72e7524",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "in 14% of 92 postings (thin or minority signal)"
+    },
+    {
+      "fact_id": "demand_experience",
+      "dimension": "demand",
+      "text": "The median minimum experience required is 5 years, with no postings accepting 0-1 years.",
+      "confidence": "Low",
+      "evidence_count": 7,
+      "base_count": 92,
+      "posting_ids": [
+        "adzuna:5996890207",
+        "adzuna:5995395252",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ],
+      "confidence_reason": "only 7 postings"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "title_rationale": "",
+    "salary_band": "$115k - $177k per year",
+    "salary_band_min": 115000.0,
+    "salary_band_max": 177000.0,
+    "currency": "USD",
+    "period": "year",
+    "salary_band_confidence": "Medium",
+    "top_skills": [
+      "Full Stack Development",
+      "TypeScript",
+      "React",
+      "Java",
+      "C++"
+    ],
+    "notes": [
+      "Highlight Full Stack Development and TypeScript skills in the job ad.",
+      "Consider positioning the salary towards the median of $140k to attract candidates.",
+      "Use the title 'Software Engineer' to align with the most common postings.",
+      "Emphasize the opportunity for mid-level candidates, as most postings require at least 5 years of experience."
+    ]
+  },
+  "hiring_outlook": {
+    "outlook": "Competitive",
+    "reason": "There are 92 postings from 66 employers, indicating strong competition.",
+    "signal": {
+      "label": "Competitive",
+      "points": 4,
+      "reasons": [
+        "moderate volume (92 postings)",
+        "66 employers competing",
+        "76% posted in last 14 days"
+      ]
+    }
+  },
+  "demand": {
+    "relevant_postings": 92,
+    "unique_employers": 66,
+    "recency": {
+      "last_7_days": 46,
+      "last_14_days": 70,
+      "last_30_days": 92,
+      "older_than_30_days": 0,
+      "unknown_date": 0
+    },
+    "median_age_days": 8,
+    "fresh_share_14d": 0.761,
+    "top_employers": [
+      {
+        "company": "Elastic",
+        "postings": 6,
+        "posting_ids": [
+          "adzuna:5993502432",
+          "adzuna:5993502929",
+          "adzuna:5993502930",
+          "adzuna:5993502129",
+          "adzuna:5993502921",
+          "adzuna:5993502319"
+        ]
+      },
+      {
+        "company": "Charles Schwab",
+        "postings": 4,
+        "posting_ids": [
+          "adzuna:5996234281",
+          "adzuna:5996249562",
+          "serpapi:8b85fb18c2e2dfa1",
+          "serpapi:9f71cc94d0f79ca4"
+        ]
+      },
+      {
+        "company": "Capital One",
+        "postings": 3,
+        "posting_ids": [
+          "adzuna:5979846744",
+          "adzuna:5986462430",
+          "adzuna:5986462558"
+        ]
+      },
+      {
+        "company": "Coinbase",
+        "postings": 3,
+        "posting_ids": [
+          "adzuna:5991316867",
+          "adzuna:5971847751",
+          "adzuna:5999906419"
+        ]
+      },
+      {
+        "company": "Oracle Corporation",
+        "postings": 3,
+        "posting_ids": [
+          "adzuna:5989973342",
+          "adzuna:5967006976",
+          "adzuna:5991332221"
+        ]
+      },
+      {
+        "company": "Trend Micro",
+        "postings": 3,
+        "posting_ids": [
+          "adzuna:5980479700",
+          "adzuna:5980497397",
+          "adzuna:5980421498"
+        ]
+      },
+      {
+        "company": "Cisco",
+        "postings": 2,
+        "posting_ids": [
+          "serpapi:3a7c54c98a2364b6",
+          "adzuna:5999906028"
+        ]
+      },
+      {
+        "company": "Deloitte",
+        "postings": 2,
+        "posting_ids": [
+          "serpapi:6d31a1d9caf63c78",
+          "adzuna:5971850917"
+        ]
+      },
+      {
+        "company": "Emerson",
+        "postings": 2,
+        "posting_ids": [
+          "adzuna:5999307225",
+          "adzuna:5998097841"
+        ]
+      },
+      {
+        "company": "Fathom Management LLC",
+        "postings": 2,
+        "posting_ids": [
+          "adzuna:6000450672",
+          "adzuna:5991794359"
+        ]
+      }
+    ],
+    "source_mix": {
+      "adzuna": 61,
+      "serpapi": 31
+    },
+    "multi_source_confirmed": 0,
+    "work_mode_mix": {
+      "unspecified": 64,
+      "remote": 16,
+      "onsite": 8,
+      "hybrid": 4
+    },
+    "publisher_mix": {
+      "Adzuna": 62,
+      "JobLeads": 8,
+      "Talents By Vaia": 4,
+      "LinkedIn": 3,
+      "Dice": 2,
+      "Schwab Jobs": 2,
+      "Jooble": 2,
+      "ZipRecruiter": 2,
+      "EFinancialCareers": 1,
+      "Indeed": 1
+    },
+    "top_titles": [
+      {
+        "title": "Software Engineer",
+        "count": 13
+      },
+      {
+        "title": "Staff Software Engineer",
+        "count": 3
+      },
+      {
+        "title": "Wireless Software Engineer",
+        "count": 3
+      },
+      {
+        "title": "Principal Software Engineer",
+        "count": 2
+      },
+      {
+        "title": "Full Stack Software Engineer - AI @ Austin, TX",
+        "count": 2
+      },
+      {
+        "title": "Full-Stack Software Engineer",
+        "count": 2
+      },
+      {
+        "title": "Senior Software Engineer (Full-Stack / AI-Native)",
+        "count": 2
+      },
+      {
+        "title": ".Net Angular Fullstack Engineer",
+        "count": 2
+      }
+    ]
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "year",
+    "disclosed": 29,
+    "disclosure_rate": 0.3152,
+    "median": 140000.0,
+    "p25": 115000.0,
+    "p75": 177000.0,
+    "min": 59280.0,
+    "max": 230000.0,
+    "histogram": [
+      {
+        "min": 59280.0,
+        "max": 93424.0,
+        "count": 2
+      },
+      {
+        "min": 93424.0,
+        "max": 127568.0,
+        "count": 10
+      },
+      {
+        "min": 127568.0,
+        "max": 161712.0,
+        "count": 4
+      },
+      {
+        "min": 161712.0,
+        "max": 195856.0,
+        "count": 8
+      },
+      {
+        "min": 195856.0,
+        "max": 230000.0,
+        "count": 5
+      }
+    ],
+    "posting_ids": [
+      "adzuna:5996272974",
+      "adzuna:5975947797",
+      "adzuna:5994422570",
+      "adzuna:5968756436",
+      "serpapi:d46123b1c07f8252",
+      "serpapi:ce5ed86c55878500",
+      "serpapi:c1b89cfc4a0913a7",
+      "serpapi:3a7c54c98a2364b6",
+      "adzuna:5996890207",
+      "adzuna:5995395252",
+      "adzuna:5989355920",
+      "adzuna:5995393927",
+      "serpapi:8b85fb18c2e2dfa1",
+      "serpapi:64ebfb86d979a319",
+      "serpapi:a392d1d4ee810641",
+      "serpapi:9f71cc94d0f79ca4",
+      "serpapi:631ea300d8d805f7",
+      "serpapi:9b4816f6ed9aaa31",
+      "serpapi:1ea072a1a94e573c",
+      "adzuna:5997015107",
+      "adzuna:5999247465",
+      "adzuna:6000450672",
+      "adzuna:5970238195",
+      "adzuna:5991794359",
+      "serpapi:07b4b61051f34cd9",
+      "serpapi:f78d6b607dfc5642",
+      "serpapi:780bd9b41fc564d0",
+      "serpapi:31a002b4e5a9bdf8",
+      "serpapi:0a3ecaf1c2ab85b5"
+    ],
+    "by_origin": {
+      "structured": 11,
+      "text": 16,
+      "description_quote": 2
+    },
+    "normalization_notes": {
+      "currency assumed USD": 16
+    },
+    "rejected": {},
+    "quotes_from_descriptions": 2
+  },
+  "skills": [
+    {
+      "skill": "Full Stack Development",
+      "count": 16,
+      "share": 0.1739,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5981040697",
+        "adzuna:5995395252",
+        "adzuna:5989355920",
+        "adzuna:5991325669",
+        "adzuna:5971850917",
+        "adzuna:5999906028",
+        "adzuna:5980479700",
+        "adzuna:5979846744",
+        "adzuna:5986462430",
+        "adzuna:5986462558",
+        "adzuna:5995393927",
+        "adzuna:5996249562",
+        "serpapi:64ebfb86d979a319",
+        "serpapi:ab9c9363c88c6ffa",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:1ea072a1a94e573c"
+      ]
+    },
+    {
+      "skill": "TypeScript",
+      "count": 16,
+      "share": 0.1739,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5975947797",
+        "adzuna:5992379691",
+        "serpapi:d9251ef184c99324",
+        "adzuna:5991331742",
+        "adzuna:5974341702",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:8b47717aceb3aa56",
+        "adzuna:5991794359",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ]
+    },
+    {
+      "skill": "React",
+      "count": 13,
+      "share": 0.1413,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5989972318",
+        "serpapi:e1fb01cd8625bcb8",
+        "adzuna:6001443450",
+        "serpapi:d3255eddcbd65426",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:178b9b3cd64759ac",
+        "serpapi:8b47717aceb3aa56",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:87887959b72e7524",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:780bd9b41fc564d0",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ]
+    },
+    {
+      "skill": "Java",
+      "count": 11,
+      "share": 0.1196,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5996233668",
+        "adzuna:5996234281",
+        "adzuna:5989972318",
+        "serpapi:e1fb01cd8625bcb8",
+        "serpapi:6d31a1d9caf63c78",
+        "adzuna:5995395252",
+        "serpapi:d3255eddcbd65426",
+        "serpapi:a392d1d4ee810641",
+        "serpapi:9f71cc94d0f79ca4",
+        "serpapi:8b47717aceb3aa56",
+        "adzuna:5999247465"
+      ]
+    },
+    {
+      "skill": "C++",
+      "count": 7,
+      "share": 0.0761,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5994422570",
+        "adzuna:5989975507",
+        "adzuna:5993735106",
+        "adzuna:5989978241",
+        "adzuna:5988076392",
+        "serpapi:e1fb01cd8625bcb8",
+        "serpapi:c1b89cfc4a0913a7"
+      ]
+    },
+    {
+      "skill": "Python",
+      "count": 7,
+      "share": 0.0761,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5989975507",
+        "adzuna:5993735106",
+        "adzuna:5989978241",
+        "adzuna:5992379691",
+        "serpapi:e1fb01cd8625bcb8",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:3a7c54c98a2364b6"
+      ]
+    },
+    {
+      "skill": ".NET",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5991331742",
+        "adzuna:5996249562",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:728e88ea2668259f",
+        "adzuna:6000450672",
+        "serpapi:fd4bf6417c0b8244"
+      ]
+    },
+    {
+      "skill": "AI",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5989972318",
+        "adzuna:5981040697",
+        "adzuna:5995395252",
+        "adzuna:5971850917",
+        "adzuna:5980479700",
+        "serpapi:d3255eddcbd65426"
+      ]
+    },
+    {
+      "skill": "Communication",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Soft",
+      "posting_ids": [
+        "adzuna:5989975507",
+        "adzuna:5993735106",
+        "adzuna:5989978241",
+        "serpapi:e1fb01cd8625bcb8",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:178b9b3cd64759ac"
+      ]
+    },
+    {
+      "skill": "Elasticsearch",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Infrastructure",
+      "posting_ids": [
+        "adzuna:5993502432",
+        "adzuna:5993502929",
+        "adzuna:5993502930",
+        "adzuna:5993502129",
+        "adzuna:5993502921",
+        "adzuna:5993502319"
+      ]
+    },
+    {
+      "skill": "Linux",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Infrastructure",
+      "posting_ids": [
+        "adzuna:5994422570",
+        "adzuna:5993735106",
+        "adzuna:5989978241",
+        "serpapi:9c2f284c45e34546",
+        "serpapi:c1b89cfc4a0913a7",
+        "serpapi:178b9b3cd64759ac"
+      ]
+    },
+    {
+      "skill": "Next.js",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Core",
+      "posting_ids": [
+        "serpapi:a9683d0bbfa8b610",
+        "serpapi:01351cd57517f0ea",
+        "serpapi:631ea300d8d805f7",
+        "serpapi:9b4816f6ed9aaa31",
+        "serpapi:f78d6b607dfc5642",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ]
+    },
+    {
+      "skill": "REST APIs",
+      "count": 6,
+      "share": 0.0652,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5989972318",
+        "serpapi:cff5e7be52680cd4",
+        "adzuna:5991331742",
+        "serpapi:07b4b61051f34cd9",
+        "serpapi:31a002b4e5a9bdf8",
+        "serpapi:0a3ecaf1c2ab85b5"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "count": 5,
+      "share": 0.0543,
+      "category": "Infrastructure",
+      "posting_ids": [
+        "serpapi:a9683d0bbfa8b610",
+        "serpapi:3a7c54c98a2364b6",
+        "adzuna:5991331742",
+        "serpapi:728e88ea2668259f",
+        "serpapi:178b9b3cd64759ac"
+      ]
+    },
+    {
+      "skill": "Angular",
+      "count": 5,
+      "share": 0.0543,
+      "category": "Core",
+      "posting_ids": [
+        "adzuna:5996249562",
+        "serpapi:8b85fb18c2e2dfa1",
+        "serpapi:728e88ea2668259f",
+        "adzuna:5991794359",
+        "serpapi:351e10285b2e5c11"
+      ]
+    }
+  ],
+  "competitors": [],
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "What specific type of Engineer are you looking for?",
+        "answer": "Software Engineer"
+      },
+      {
+        "question": "Which city or region in Texas should we focus on?",
+        "answer": "Austin"
+      },
+      {
+        "question": "What level of Software Engineer are you looking for?",
+        "answer": "Mid-level (3-5 years)"
+      }
+    ],
+    "plan_edits": [],
+    "postings_fetched": 148,
+    "postings_analysed": 92,
+    "postings_excluded": 43,
+    "duplicates_removed": 13,
+    "sources_used": {
+      "Adzuna": 92,
+      "JSearch": 0,
+      "SerpApi": 56
+    },
+    "source_errors": [
+      "JSearch (skipped): temporarily disabled after: HTTP 403: {\"message\":\"You are not subscribed to this API.\"}",
+      "SerpApi (timeout): no response within 20s"
+    ],
+    "fetch_attempts": 1,
+    "broaden_steps": [],
+    "assumptions": [
+      "The role is specifically for a Software Engineer in Austin, Texas, at a mid-level experience of 3-5 years."
+    ],
+    "warnings": [
+      "Some salaries were normalized: currency assumed USD (16)"
+    ],
+    "models_used": [
+      "openai/gpt-4o-mini",
+      "anthropic/claude-haiku-4.5"
+    ],
+    "batches": 6,
+    "extraction_methods": {
+      "llm": 6
+    }
+  },
+  "approved": true,
+  "approved_at": "2026-12-14T13:10:15+00:00",
+  "corrections": []
+}
