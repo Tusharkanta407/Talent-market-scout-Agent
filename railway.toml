@@ -6,7 +6,8 @@ dockerfilePath = "backend/Dockerfile"
 watchPatterns = ["backend/**"]
 
 [deploy]
-startCommand = "uvicorn app.api.main:app --host 0.0.0.0 --port $PORT"
+# Must use a shell so $PORT expands (Railway does not expand it for bare commands).
+startCommand = "sh -c 'uvicorn app.api.main:app --host 0.0.0.0 --port ${PORT:-8000}'"
 healthcheckPath = "/api/health"
 healthcheckTimeout = 30
 restartPolicyType = "ON_FAILURE"
