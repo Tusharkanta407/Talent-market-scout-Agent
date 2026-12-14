@@ -195,7 +195,7 @@ export function formatRelativeDate(isoDate: string, nowMs = Date.now()): string 
 
 export function briefFilename(session: ResearchSession, clientName: string): string {
   const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-  return `talentscout-${slug(clientName)}-${slug(session.roleTitle)}-${slug(session.location)}.md`;
+  return `talentscout-${slug(clientName)}-${slug(session.roleTitle)}-${slug(session.location)}.pdf`;
 }
 
 export function parseCommaList(input: string): string[] {

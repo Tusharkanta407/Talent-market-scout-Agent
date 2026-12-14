@@ -2,6 +2,7 @@ import type {
   AgentMessage,
   AgentTimelineStep,
   ClientAccount,
+  MarketBrief,
   MarketOutlook,
   MemoryItem,
   PlanEdits,
@@ -322,18 +323,95 @@ export function requestDraftPlanChat(payload: {
   });
 }
 
-export async function downloadBriefMarkdown(threadId: string, filename: string): Promise<void> {
-  const res = await fetch(apiUrl(`/api/runs/${encodeURIComponent(threadId)}/brief.md`));
-  if (!res.ok) throw new Error('Brief is not ready yet.');
-  const blob = new Blob([await res.text()], { type: 'text/markdown;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = filename;
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  URL.revokeObjectURL(url);
+/** Build and download a PDF of the market brief (client-side via jsPDF). */
+export async function downloadBriefPdf(
+  threadId: string,
+  filename: string,
+  brief?: MarketBrief | null,
+  meta?: { roleTitle?: string; location?: string; clientName?: string }
+): Promise<void> {
+  const { jsPDF } = await import('jspdf');
+  const doc = new jsPDF({ unit: 'pt', format: 'a4' });
+  const pageW = doc.internal.pageSize.getWidth();
+  const pageH = doc.internal.pageSize.getHeight();
+  const margin = 48;
+  const maxW = pageW - margin * 2;
+  let y = margin;
+
+  const ensureSpace = (needed: number) => {
+    if (y + needed > pageH - margin) {
+      doc.addPage();
+      y = margin;
+    }
+  };
+
+  const writeWrapped = (text: string, fontSize: number, style: 'normal' | 'bold' = 'normal', gap = 6) => {
+    doc.setFont('helvetica', style);
+    doc.setFontSize(fontSize);
+    const lines = doc.splitTextToSize(text || '', maxW) as string[];
+    const lineH = fontSize * 1.35;
+    ensureSpace(lines.length * lineH + gap);
+    doc.text(lines, margin, y);
+    y += lines.length * lineH + gap;
+  };
+
+  const heading = (text: string) => {
+    y += 8;
+    writeWrapped(text, 13, 'bold', 8);
+  };
+
+  const pdfName = filename.toLowerCase().endsWith('.pdf') ? filename : `${filename.replace(/\.md$/i, '')}.pdf`;
+
+  writeWrapped('Talent Market Scout — Market Brief', 16, 'bold', 10);
+  const subtitle = [meta?.clientName, meta?.roleTitle, meta?.location].filter(Boolean).join(' · ');
+  if (subtitle) writeWrapped(subtitle, 11, 'normal', 14);
+
+  if (brief) {
+    writeWrapped(
+      `Postings: ${brief.totalPostings} · Employers: ${brief.uniqueEmployers} · Median pay: ${brief.medianPayFormatted} · Outlook: ${brief.outlook}`,
+      10,
+      'normal',
+      12
+    );
+    heading('Executive summary');
+    writeWrapped(brief.executiveSummary || brief.outlookSummary || '', 10);
+    heading('Hiring recommendations');
+    writeWrapped(`Suggested title: ${brief.recommendations.suggestedTitle}`, 10);
+    writeWrapped(`Salary band: ${brief.recommendations.suggestedSalaryRange}`, 10);
+    writeWrapped(`Lead skills: ${brief.recommendations.leadSkills || 'n/a'}`, 10);
+    writeWrapped(brief.recommendations.sourcingChannel || '', 10);
+    for (const note of brief.recommendations.notes ?? []) writeWrapped(`• ${note}`, 10);
+    heading('Most requested skills');
+    for (const s of brief.topSkills.slice(0, 12)) {
+      writeWrapped(`${s.skill}: ${s.percentage}% (${s.postingCount} postings)`, 10, 'normal', 4);
+    }
+    if (brief.insights?.length) {
+      heading('Insights');
+      for (const ins of brief.insights.slice(0, 20)) {
+        writeWrapped(`[${ins.confidence}] ${ins.text}`, 10, 'normal', 6);
+      }
+    }
+    const rn = brief.runNotes;
+    if (rn?.warnings?.length) {
+      heading('Run notes');
+      for (const w of rn.warnings) writeWrapped(`• ${w}`, 9, 'normal', 4);
+    }
+  } else {
+    const res = await fetch(apiUrl(`/api/runs/${encodeURIComponent(threadId)}/brief.md`));
+    if (!res.ok) throw new Error('Brief is not ready yet.');
+    const md = await res.text();
+    const plain = md
+      .replace(/^#{1,6}\s+/gm, '')
+      .replace(/\*\*(.*?)\*\*/g, '$1')
+      .replace(/^\s*[-*]\s+/gm, '• ')
+      .replace(/`([^`]+)`/g, '$1');
+    for (const para of plain.split(/\n{2,}/)) {
+      const t = para.replace(/\n/g, ' ').trim();
+      if (t) writeWrapped(t, 10, 'normal', 10);
+    }
+  }
+
+  doc.save(pdfName);
 }
 
 export function formatTimeStamp(date = new Date()): string {

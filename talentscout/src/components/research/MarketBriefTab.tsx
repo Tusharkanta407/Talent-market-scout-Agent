@@ -12,7 +12,7 @@ interface MarketBriefTabProps {
   canApprove: boolean;
   isBusy: boolean;
   onApproveBrief: () => void;
-  onExportMarkdown: () => void;
+  onExportPdf: () => void;
   onShowEvidence: (label: string, ids: string[]) => void;
 }
 
@@ -42,7 +42,7 @@ export function MarketBriefTab({
   canApprove,
   isBusy,
   onApproveBrief,
-  onExportMarkdown,
+  onExportPdf,
   onShowEvidence,
 }: MarketBriefTabProps) {
   const analyticsRef = useRef<HTMLDivElement>(null);
@@ -173,9 +173,9 @@ export function MarketBriefTab({
         <section className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-[15px] font-semibold text-[#101828] dark:text-white">Insights and evidence</h2>
-            <Button variant="outline" size="sm" onClick={onExportMarkdown}>
+            <Button variant="outline" size="sm" onClick={onExportPdf}>
               <Download className="h-3.5 w-3.5" />
-              <span>Download brief (.md)</span>
+              <span>Download brief (PDF)</span>
             </Button>
           </div>
           <div className="rounded-xl border border-[#E4E7EC] dark:border-[#232733] bg-white dark:bg-[#0B0C10] divide-y divide-[#F0F2F5] dark:divide-[#191D27]">

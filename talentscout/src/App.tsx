@@ -11,7 +11,7 @@ import type {
 } from './types/research';
 import {
   createClient,
-  downloadBriefMarkdown,
+  downloadBriefPdf,
   fetchWorkspaceData,
   formatTimeStamp,
   getSession,
@@ -321,9 +321,11 @@ export default function App() {
 
   const handleExportBrief = (session: ResearchSession) => {
     const clientName = clients.find((c) => c.id === session.clientId)?.name ?? session.clientName ?? 'client';
-    downloadBriefMarkdown(session.id, briefFilename(session, clientName)).catch((err) =>
-      setAgentError(err instanceof Error ? err.message : 'Download failed.')
-    );
+    downloadBriefPdf(session.id, briefFilename(session, clientName), session.brief, {
+      clientName,
+      roleTitle: session.roleTitle,
+      location: session.location,
+    }).catch((err) => setAgentError(err instanceof Error ? err.message : 'PDF download failed.'));
   };
 
   const breadcrumbs: BreadcrumbItem[] = useMemo(() => {
@@ -457,7 +459,7 @@ export default function App() {
               onChangeTab={(tab) => setRoute({ view: 'research', sessionId: activeSession.id, tab })}
               onResume={resumeResearch}
               onRetry={retryResearch}
-              onExportMarkdown={handleExportBrief}
+              onExportPdf={handleExportBrief}
               onShowEvidence={setEvidenceFocus}
             />
           )}

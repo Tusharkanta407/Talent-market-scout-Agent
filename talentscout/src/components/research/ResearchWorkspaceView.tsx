@@ -22,7 +22,7 @@ interface ResearchWorkspaceViewProps {
   onChangeTab: (tab: ResearchTab) => void;
   onResume: (sessionId: string, payload: ResumePayload) => void;
   onRetry: (sessionId: string) => void;
-  onExportMarkdown: (session: ResearchSession) => void;
+  onExportPdf: (session: ResearchSession) => void;
   onShowEvidence: (focus: EvidenceFocus | null) => void;
 }
 
@@ -95,7 +95,7 @@ export function ResearchWorkspaceView({
   onChangeTab,
   onResume,
   onRetry,
-  onExportMarkdown,
+  onExportPdf,
   onShowEvidence,
 }: ResearchWorkspaceViewProps) {
   const req = session.requirements;
@@ -159,7 +159,7 @@ export function ResearchWorkspaceView({
             canApprove={canApprove}
             isBusy={isBusy}
             onApproveBrief={() => resume({ action: 'approve' })}
-            onExportMarkdown={() => onExportMarkdown(session)}
+            onExportPdf={() => onExportPdf(session)}
             onShowEvidence={(label, ids) => {
               onShowEvidence({ label, ids });
               onChangeTab('evidence');

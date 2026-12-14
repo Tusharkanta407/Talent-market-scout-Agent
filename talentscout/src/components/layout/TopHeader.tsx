@@ -105,7 +105,7 @@ export function TopHeader({
             onClick={onExport}
             className="h-9 px-4 text-[13px] rounded-lg dark:border-[#2C3140] dark:hover:bg-[#131620]"
           >
-            <span>Export</span>
+            <span>Export PDF</span>
             <Download className="h-3.5 w-3.5" />
           </Button>
         )}
