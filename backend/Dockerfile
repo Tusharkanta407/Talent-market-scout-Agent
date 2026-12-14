@@ -17,7 +17,6 @@ COPY backend/app ./app
 # On Railway use DATABASE_URL (Postgres); attach a Railway Volume to /data only if you need local files.
 ENV DATA_DIR=/data CACHE_DIR=/data/cache
 
-# Railway injects PORT; default 8000 for local `docker run -p 8000:8000`.
-ENV PORT=8000
+# Listen on 8000. In Railway Networking, set the service/domain port to 8000.
 EXPOSE 8000
-CMD ["sh", "-c", "uvicorn app.api.main:app --host 0.0.0.0 --port ${PORT}"]
+CMD ["uvicorn", "app.api.main:app", "--host", "0.0.0.0", "--port", "8000"]

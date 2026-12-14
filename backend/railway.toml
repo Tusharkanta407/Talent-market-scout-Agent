@@ -1,12 +1,10 @@
-# Prefer the repo-root railway.toml. If you point Railway Config File at
-# `/backend/railway.toml`, keep Root Directory empty — dockerfilePath is repo-root-relative.
 [build]
 builder = "DOCKERFILE"
 dockerfilePath = "backend/Dockerfile"
 watchPatterns = ["backend/**"]
 
 [deploy]
-startCommand = "sh -c 'uvicorn app.api.main:app --host 0.0.0.0 --port ${PORT:-8000}'"
+startCommand = "uvicorn app.api.main:app --host 0.0.0.0 --port 8000"
 healthcheckPath = "/api/health"
 healthcheckTimeout = 30
 restartPolicyType = "ON_FAILURE"
